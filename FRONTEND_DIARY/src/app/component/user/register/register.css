@@ -1,0 +1,156 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Background */
+body {
+  font-family: "Poppins", sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #ff6a00, #ee0979, #2575fc, #42e695);
+  background-size: 400% 400%;
+  animation: gradientBG 10s ease infinite;
+  overflow: hidden;
+}
+
+/* Container */
+.register-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+/* Card with glass effect */
+.register-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  padding: 40px;
+  width: 380px;
+  text-align: center;
+  color: white;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+  animation: fadeInUp 1.2s ease;
+  border: 2px solid rgba(255, 255, 255, 0.2);
+}
+
+/* Logo animation */
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  background: linear-gradient(45deg, #ffcc70, #ff6a00, #ee0979, #42e695);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: pulse 2s infinite;
+}
+
+/* Titles */
+.register-card h1 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.register-card p {
+  font-size: 14px;
+  margin-bottom: 25px;
+  color: #f1f1f1;
+}
+
+/* Input group */
+.input-group {
+  display: flex;
+  align-items: center;
+  background: rgba(255,255,255,0.2);
+  border-radius: 10px;
+  padding: 12px;
+  margin-bottom: 15px;
+  transition: 0.3s;
+}
+
+.input-group span {
+  margin-right: 10px;
+  font-size: 18px;
+}
+
+.input-group input {
+  border: none;
+  outline: none;
+  background: transparent;
+  color: white;
+  font-size: 15px;
+  flex: 1;
+}
+
+/* Focus effect */
+.input-group:focus-within {
+  background: rgba(255, 255, 255, 0.35);
+  box-shadow: 0 0 10px rgba(255,255,255,0.5);
+}
+
+/* Button */
+form button {
+  width: 100%;
+  padding: 14px;
+  background: linear-gradient(90deg, #ff6a00, #ee0979, #2575fc);
+  background-size: 300% 300%;
+  border: none;
+  border-radius: 12px;
+  font-size: 16px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+  animation: gradientButton 6s ease infinite;
+}
+
+form button:hover {
+  transform: scale(1.05) rotate(-1deg);
+}
+
+/* Login link */
+.login-link {
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.login-link a {
+  color: #ffcc70;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.login-link a:hover {
+  color: #fff;
+  text-shadow: 0 0 10px #ffcc70;
+}
+
+/* Animations */
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(50px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.05); }
+}
+
+@keyframes gradientButton {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}

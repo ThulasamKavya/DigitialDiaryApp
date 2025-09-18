@@ -1,0 +1,71 @@
+<div class="user-management-container">
+  <h1 class="title">👥 User Management</h1>
+
+  <!-- Add User Button -->
+  <button class="btn-add" onclick="openAddModal()">➕ Add New User</button>
+
+  <!-- User Table -->
+  <table class="user-table">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Role</th>
+        <th>Status</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Rhea Kapoor</td>
+        <td>rhea@example.com</td>
+        <td>Admin</td>
+        <td><span class="status active">Active</span></td>
+        <td>
+          <button class="btn-edit" onclick="openEditModal()">✏️ Edit</button>
+          <button class="btn-delete" onclick="openDeleteModal()">🗑️ Delete</button>
+        </td>
+      </tr>
+      <tr>
+        <td>John Doe</td>
+        <td>john@example.com</td>
+        <td>User</td>
+        <td><span class="status inactive">Inactive</span></td>
+        <td>
+          <button class="btn-edit" onclick="openEditModal()">✏️ Edit</button>
+          <button class="btn-delete" onclick="openDeleteModal()">🗑️ Delete</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- Add / Edit Modal -->
+<div id="modal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">&times;</span>
+    <h2 id="modal-title">Add / Edit User</h2>
+    <input type="text" placeholder="Full Name" />
+    <input type="email" placeholder="Email" />
+    <select>
+      <option value="admin">Admin</option>
+      <option value="user">User</option>
+    </select>
+    <select>
+      <option value="active">Active</option>
+      <option value="inactive">Inactive</option>
+    </select>
+    <button class="btn-save">💾 Save</button>
+  </div>
+</div>
+
+<!-- Delete Modal -->
+<div id="deleteModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeDeleteModal()">&times;</span>
+    <h2>🗑️ Confirm Delete</h2>
+    <p>Are you sure you want to delete this user?</p>
+    <button class="btn-delete-confirm">Yes, Delete</button>
+    <button class="btn-cancel" onclick="closeDeleteModal()">Cancel</button>
+  </div>
+</div>

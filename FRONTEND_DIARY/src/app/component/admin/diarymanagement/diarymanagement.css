@@ -1,0 +1,113 @@
+.diary-management-container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 25px;
+  background: linear-gradient(135deg, #f6d365, #fda085, #a1c4fd, #c2e9fb);
+  background-size: 300% 300%;
+  animation: gradientBG 12s ease infinite;
+  border-radius: 20px;
+  font-family: "Poppins", sans-serif;
+  color: #333;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Title */
+.title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  background: linear-gradient(45deg, #ff6a00, #ee0979);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: fadeInDown 1s ease;
+}
+
+/* Search & Filter */
+.search-filter {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.search-filter input {
+  flex: 1;
+  padding: 10px 12px;
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  transition: all 0.3s ease;
+}
+
+.search-filter input:focus {
+  border-color: #42e695;
+  box-shadow: 0 0 8px rgba(66,230,149,0.5);
+  outline: none;
+}
+
+.btn-filter {
+  padding: 10px 18px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(45deg, #42e695, #3bb2b8);
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.btn-filter:hover {
+  transform: translateY(-3px) scale(1.05);
+}
+
+/* Table */
+.diary-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+  animation: fadeIn 1s ease;
+}
+
+.diary-table th, .diary-table td {
+  padding: 12px 15px;
+  text-align: left;
+}
+
+.diary-table thead {
+  background: linear-gradient(45deg, #ff9a9e, #fad0c4);
+  color: #fff;
+}
+
+.diary-table tbody tr {
+  background: rgba(255,255,255,0.85);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.diary-table tbody tr:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+}
+
+/* Buttons */
+.btn-view, .btn-delete {
+  border: none;
+  border-radius: 8px;
+  padding: 6px 12px;
+  cursor: pointer;
+  margin-right: 5px;
+  font-weight: bold;
+  color: #fff;
+  transition: all 0.3s ease;
+}
+
+.btn-view { background: #3bb2b8; }
+.btn-view:hover { transform: scale(1.05); }
+
+.btn-delete { background: #fc354c; }
+.btn-delete:hover { transform: scale(1.05); }
+
+/* Animations */
+@keyframes fadeInDown { from {opacity:0; transform: translateY(-30px);} to {opacity:1; transform: translateY(0);} }
+@keyframes fadeIn { from {opacity:0;} to {opacity:1;} }
+@keyframes gradientBG { 0%{background-position:0% 50%}50%{background-position:100% 50%}100%{background-position:0% 50%} }

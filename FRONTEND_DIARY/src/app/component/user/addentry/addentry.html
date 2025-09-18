@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Create Diary Entry</title>
+  <link rel="stylesheet" href="addentry.css">
+</head>
+<body>
+  <div class="add-entry-container">
+    <h1 class="heading">✍️ Create a New Diary Entry</h1>
+
+    <!-- Title -->
+    <div class="form-group">
+      <label for="title">Entry Title</label>
+      <input type="text" id="title" placeholder="Enter your diary title..." />
+    </div>
+
+    <!-- Rich Text Editor -->
+    <div class="form-group">
+      <label for="editor">Your Thoughts</label>
+      <div id="editor" class="editor" contenteditable="true">
+        Start writing here...
+      </div>
+    </div>
+
+    <!-- Tags -->
+    <div class="form-group">
+      <label for="tags">Tags</label>
+      <input type="text" id="tags" placeholder="e.g., Happy, Travel, Work" />
+    </div>
+
+    <!-- Buttons -->
+    <div class="button-group">
+      <button class="btn save">💾 Save</button>
+    </div>
+  </div>
+</body>
+</html>

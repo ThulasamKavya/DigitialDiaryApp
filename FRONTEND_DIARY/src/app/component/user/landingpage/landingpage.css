@@ -1,0 +1,155 @@
+/* Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+
+/* Body & Background */
+body {
+  background: linear-gradient(-45deg, #ff9a9e, #fad0c4, #a18cd1, #fbc2eb);
+  background-size: 400% 400%;
+  animation: gradientBG 15s ease infinite;
+  color: #fff;
+}
+
+/* Animated Background */
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background: rgba(0,0,0,0.5);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(10px);
+}
+
+.navbar .logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 25px;
+}
+
+.nav-links li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover { color: #ff6a00; }
+
+.login-btn {
+  background: #ff416c;
+  padding: 8px 15px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.login-btn:hover { background: #ff6a00; }
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  animation: fadeIn 1.5s ease forwards;
+}
+
+.hero h1 {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+  animation: glowText 2s infinite alternate;
+}
+
+.hero p { font-size: 1.2rem; margin-bottom: 25px; }
+
+.cta-button {
+  padding: 15px 30px;
+  font-size: 1.2rem;
+  background: linear-gradient(45deg, #ff6a00, #ee0979);
+  border-radius: 10px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: bold;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.cta-button:hover {
+  transform: translateY(-5px) scale(1.05);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+}
+
+/* Glow animation */
+@keyframes glowText {
+  0% { text-shadow: 0 0 10px #fff, 0 0 20px #ff6a00; }
+  100% { text-shadow: 0 0 20px #ff416c, 0 0 30px #ff6a00; }
+}
+
+/* Features Section */
+.features {
+  text-align: center;
+  padding: 60px 20px;
+  background: rgba(0,0,0,0.4);
+  animation: fadeIn 1.5s ease forwards;
+}
+
+.features h2 { font-size: 2.8rem; margin-bottom: 30px; }
+
+.feature-cards {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: linear-gradient(135deg, #ff6a00, #ee0979);
+  padding: 25px;
+  width: 250px;
+  border-radius: 20px;
+  text-align: center;
+  transition: transform 0.4s, box-shadow 0.4s, background 0.4s;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 15px 30px rgba(0,0,0,0.5);
+  background: linear-gradient(135deg, #ee0979, #ff6a00);
+}
+
+.card h3 { font-size: 1.5rem; margin-bottom: 10px; }
+.card p { font-size: 1rem; }
+
+/* About & Contact Section */
+.about, .contact {
+  text-align: center;
+  padding: 60px 20px;
+  background: rgba(0,0,0,0.3);
+  animation: fadeIn 1.5s ease forwards;
+}
+
+.about h2, .contact h2 { font-size: 2.5rem; margin-bottom: 20px; }
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 25px;
+  background: rgba(0,0,0,0.6);
+  font-size: 1rem;
+}
+
+/* Fade-in animation */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}

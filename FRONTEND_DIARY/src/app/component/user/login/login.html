@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>User Login</title>
+  <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+  <div class="login-container">
+    <div class="login-card">
+      <h2>User Login</h2>
+
+      <form id="loginForm">
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" placeholder="Enter your email" required>
+        </div>
+
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input type="password" id="password" placeholder="Enter your password" required>
+        </div>
+
+        <button type="submit" class="btn-login">Login</button>
+      </form>
+
+      <p class="register-link">
+        Don't have an account? <a href="register.html">Register</a>
+      </p>
+    </div>
+  </div>
+
+  <script>
+    // Handle login form
+    document.getElementById("loginForm").addEventListener("submit", function(e) {
+      e.preventDefault(); // stop page refresh
+
+      const email = document.getElementById("email").value;
+      const password = document.getElementById("password").value;
+
+      // Dummy check (you can replace with backend validation later)
+      if (email && password) {
+        alert("Login successful ✅");
+        window.location.href = "dashboard.html"; // redirect to dashboard
+      } else {
+        alert("Please enter valid details ❌");
+      }
+    });
+  </script>
+
+</body>
+</html>
